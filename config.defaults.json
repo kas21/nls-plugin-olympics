@@ -1,0 +1,7 @@
+{
+    "refresh_minutes": 30,
+    "scroll_speed": 0.12,
+    "rotation_rate": 5,
+    "large_font": true,
+    "top_n": 0
+}
